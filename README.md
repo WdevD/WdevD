@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+☕ Support my work
+
+If you enjoy my open-source projects, consider supporting my development.
+
+<a href="https://buymeacoffee.com/SEU_NICKNAME">
+<img src="https://img.shields.io/badge/Buy_Me_a_Coffee-☕-FFDD00?style=for-the-badge" alt="Buy Me a Coffee" />
+</a>
+
 <!--
 **WdevD/WdevD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
