@@ -1,12 +1,11 @@
 ## Hi there 👋
 
-☕ Support my work
+☕ Support this project
+If you find my projects useful, consider supporting my work!
 
-If you enjoy my open-source projects, consider supporting my development.
+Your donations help me maintain and improve my open-source projects.
 
-<a href="https://buymeacoffee.com/WdevD">
-<img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support_My_Work-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
-</a>
+<a href="https://www.buymeacoffee.com/WdevD" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 <!--
 **WdevD/WdevD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
